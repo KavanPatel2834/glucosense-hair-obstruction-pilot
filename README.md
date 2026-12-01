@@ -62,6 +62,7 @@ The method removed visible hair but worsened model outputs. This is an explorato
 
 ## References
 
-- M. Bebawy et al., *GlucoSense*, MobiCom 2025.
+- N. Sharma, M. Bebawy, Y. Y. Ng, and M. Hefeeda, [*GlucoSense: Non-Invasive Glucose Monitoring using Mobile Devices*](https://doi.org/10.1145/3680207.3723472), ACM MobiCom 2025. [Official PDF](https://www2.cs.sfu.ca/~mhefeeda/Papers/mobicom25_GlucoSense.pdf)
+- [Official GlucoSense code and released materials](https://github.com/mariam-bebawy/glucosense-mobicom25)
 - A. Telea, *An Image Inpainting Technique Based on the Fast Marching Method*, 2004.
 - N. Otsu, *A Threshold Selection Method from Gray-Level Histograms*, 1979.
