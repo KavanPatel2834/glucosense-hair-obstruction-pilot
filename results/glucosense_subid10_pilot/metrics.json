@@ -1,0 +1,48 @@
+{
+  "analysis_scope": "EXPLORATORY ONLY \u2014 feature RobustScaler missing from released model artifact",
+  "feature_scaler": "RobustScaler fit on unlabeled raw held-out pixels, then reused unchanged for cleaned pixels",
+  "target_scaler": "RobustScaler fit on released label workbook's official training partition",
+  "subject_id": 10,
+  "raw": {
+    "n_images": 8,
+    "mard_percent": 15.597898856790065,
+    "mae_mgdl": 20.18795537384033,
+    "rmse_mgdl": 21.595614984937477,
+    "clarke_counts": {
+      "A": 6,
+      "B": 2,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "clarke_percent": {
+      "A": 75.0,
+      "B": 25.0,
+      "C": 0.0,
+      "D": 0.0,
+      "E": 0.0
+    }
+  },
+  "hair_cleaned": {
+    "n_images": 8,
+    "mard_percent": 17.84780803357125,
+    "mae_mgdl": 23.282153600769043,
+    "rmse_mgdl": 25.345578974953163,
+    "clarke_counts": {
+      "A": 5,
+      "B": 3,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "clarke_percent": {
+      "A": 62.5,
+      "B": 37.5,
+      "C": 0.0,
+      "D": 0.0,
+      "E": 0.0
+    }
+  },
+  "mean_prediction_change_mgdl": 4.218069076538086,
+  "mean_hair_mask_percent": 3.9798583984375
+}

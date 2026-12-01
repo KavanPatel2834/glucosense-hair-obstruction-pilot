@@ -1,0 +1,29 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.python-packages/
+.build-final-ppt/
+
+# Downloaded data, models, and original archives
+assets/
+data/
+glucosense-mobicom25/
+glucosense-mobicom25-main/
+*.zip
+*.pth
+
+# Transient logs and private build material
+tmp/
+*.out
+*.err
+
+# Keep only the small final result tables, not local image evidence or legacy proxy results
+results/*
+!results/glucosense_subid10_pilot/
+results/glucosense_subid10_pilot/*
+!results/glucosense_subid10_pilot/metrics.json
+!results/glucosense_subid10_pilot/predictions.csv
+
+# Earlier proxy experiment, excluded to keep this repository focused on the final GlucoSense pilot
+scripts/download_data.py
+scripts/run_experiment.py
